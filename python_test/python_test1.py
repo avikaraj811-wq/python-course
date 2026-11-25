@@ -11,7 +11,7 @@ while attempts > 0:
         print("You are cold")
         attempts = attempts - 1
     else:
-        print("You are hot")
+        print("You are warm")
         attempts = attempts - 1
         
 print(f"Game over! the number was {secret}!")   
