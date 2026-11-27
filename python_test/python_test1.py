@@ -14,4 +14,4 @@ while attempts > 0:
         print("You are warm")
         attempts = attempts - 1
         
-print(f"Game over! the number was {secret}!")   
+print(f"Game over! The number was {secret}!")   
